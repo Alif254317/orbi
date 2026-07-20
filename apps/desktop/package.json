@@ -239,7 +239,7 @@
       ]
     },
     "win": {
-      "legalTrademarks": "Hermes",
+      "legalTrademarks": "Orbi",
       "target": [
         "nsis",
         "msi"
@@ -249,7 +249,7 @@
     "linux": {
       "category": "Development",
       "maintainer": "Nous Research <support@nousresearch.com>",
-      "synopsis": "Native desktop shell for Hermes Agent.",
+      "synopsis": "Aplicativo desktop do Orbi — seu agente de IA pessoal.",
       "target": [
         "AppImage",
         "deb",
@@ -260,8 +260,8 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "perMachine": false,
-      "shortcutName": "Hermes",
-      "uninstallDisplayName": "Hermes",
+      "shortcutName": "Orbi",
+      "uninstallDisplayName": "Orbi",
       "warningsAsErrors": false
     }
   }
