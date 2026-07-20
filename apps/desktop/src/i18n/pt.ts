@@ -557,5 +557,291 @@ export const pt = defineLocale({
       modelTitle: (provider, model) => `Modelo · ${provider}: ${model}`,
       providerModelTitle: (provider, model) => `${provider} · ${model}`
     }
+  },
+
+  boot: {
+    ready: 'O Orbi Desktop está pronto',
+    desktopBootFailedWithMessage: message => `Falha ao iniciar o desktop: ${message}`,
+    steps: {
+      connectingGateway: 'Conectando o gateway do desktop',
+      loadingSettings: 'Carregando as configurações do Orbi',
+      loadingSessions: 'Carregando sessões recentes',
+      startingDesktopConnection: 'Iniciando a conexão do desktop',
+      startingHermesDesktop: 'Iniciando o Orbi Desktop…'
+    },
+    errors: {
+      backgroundExited: 'O processo em segundo plano do Orbi foi encerrado.',
+      backgroundExitedDuringStartup: 'O processo em segundo plano do Orbi foi encerrado durante a inicialização.',
+      backendStopped: 'Backend parado',
+      desktopBootFailed: 'Falha ao iniciar o desktop',
+      gatewayConnectionLost: 'Conexão com o gateway perdida',
+      gatewaySignInRequired: 'Login no gateway necessário',
+      ipcBridgeUnavailable: 'A ponte IPC do desktop está indisponível.'
+    },
+    failure: {
+      title: 'O Orbi não conseguiu iniciar',
+      description:
+        'O gateway em segundo plano não subiu. Tente um dos passos de recuperação abaixo. Nada aqui apaga suas conversas ou configurações.',
+      remoteTitle: 'Login no gateway remoto necessário',
+      remoteDescription:
+        'Sua sessão no gateway remoto expirou. Faça login novamente para reconectar. Nada aqui apaga suas conversas ou configurações.',
+      retry: 'Tentar de novo',
+      repairInstall: 'Reparar instalação',
+      useLocalGateway: 'Usar gateway local',
+      gatewaySettings: 'Configurações do gateway',
+      back: 'Voltar',
+      openLogs: 'Abrir logs',
+      repairHint: 'O reparo executa o instalador de novo e pode levar alguns minutos numa máquina nova.',
+      remoteSignInHint: signInLabel =>
+        `Sai da sessão remota salva no navegador e abre ${signInLabel}. Use o gateway local para trocar para o backend embutido.`,
+      signOutAndSignIn: 'Sair e entrar',
+      remoteFailureHint: 'Verifique a URL do gateway e o login em Configurações do gateway, ou troque para o gateway local.',
+      hideRecentLogs: 'Ocultar logs recentes',
+      showRecentLogs: 'Mostrar logs recentes',
+      signedInTitle: 'Conectado',
+      signedInMessage: 'Reconectando ao gateway remoto…',
+      signInIncompleteTitle: 'Login incompleto',
+      signInIncompleteMessage: 'A janela de login fechou antes de concluir a autenticação.',
+      signInFailed: 'Falha no login',
+      signInToRemoteGateway: 'Entrar no gateway remoto',
+      signInWithProvider: provider => `Entrar com ${provider}`,
+      identityProvider: 'seu provedor de identidade'
+    }
+  },
+
+  notifications: {
+    region: 'Notificações',
+    hide: 'Ocultar',
+    show: 'Mostrar',
+    more: count => `mais ${count} ${count === 1 ? 'notificação' : 'notificações'}`,
+    clearAll: 'Limpar tudo',
+    dismiss: 'Dispensar notificação',
+    details: 'Detalhes',
+    copyDetail: 'Copiar detalhe',
+    copyDetailFailed: 'Não foi possível copiar o detalhe da notificação',
+    backendOutOfDateTitle: 'Backend desatualizado',
+    backendOutOfDateMessage:
+      'Seu backend do Orbi está mais antigo que este app desktop e pode não funcionar corretamente. Atualize para alinhá-los.',
+    installMethodUnsupportedTitle: 'Método de instalação não suportado',
+    updateHermes: 'Atualizar o Orbi',
+    updateReadyTitle: 'Atualização pronta',
+    updateReadyMessage: count => `${count} nova${count === 1 ? '' : 's'} mudança${count === 1 ? '' : 's'} disponível${count === 1 ? '' : 'is'}.`,
+    seeWhatsNew: 'Ver novidades',
+    errors: {
+      elevenLabsNeedsKey: 'O STT da ElevenLabs precisa de ELEVENLABS_API_KEY.',
+      elevenLabsRejectedKey: 'A ElevenLabs rejeitou a chave de API (401).',
+      methodNotAllowed:
+        'O backend do desktop rejeitou a requisição (405 Method Not Allowed). Tente reiniciar o Orbi Desktop.',
+      microphonePermission: 'A permissão do microfone foi negada.',
+      openaiRejectedApiKey: 'A OpenAI rejeitou a chave de API.',
+      openaiRejectedApiKeyWithStatus: status => `A OpenAI rejeitou a chave de API (${status} invalid_api_key).`,
+      openaiTtsNeedsKey: 'O TTS da OpenAI precisa de VOICE_TOOLS_OPENAI_KEY ou OPENAI_API_KEY.'
+    },
+    voice: {
+      configureSpeechToText: 'Configure o reconhecimento de fala para usar o modo de voz.',
+      couldNotStartSession: 'Não foi possível iniciar a sessão de voz',
+      microphoneAccessDenied: 'Acesso ao microfone negado.',
+      microphoneConstraintsUnsupported: 'As restrições de microfone não são suportadas por este dispositivo.',
+      microphoneFailed: 'Falha no microfone',
+      microphoneInUse: 'O microfone já está em uso por outro app.',
+      microphonePermissionDenied: 'A permissão do microfone foi negada.',
+      microphoneStartFailed: 'Não foi possível iniciar a gravação do microfone.',
+      microphoneUnsupported: 'Este ambiente não suporta gravação de microfone.',
+      noMicrophone: 'Nenhum microfone encontrado.',
+      noSpeechDetected: 'Nenhuma fala detectada',
+      playbackFailed: 'Falha na reprodução de voz',
+      recordingFailed: 'Falha na gravação de voz',
+      transcriptionFailed: 'Falha na transcrição de voz',
+      transcriptionUnavailable: 'A transcrição de voz ainda não está disponível.',
+      tryRecordingAgain: 'Tente gravar de novo.',
+      unavailable: 'Voz indisponível'
+    },
+    native: {
+      approvalTitle: 'Aprovação necessária',
+      approveAction: 'Aprovar',
+      rejectAction: 'Rejeitar',
+      inputTitle: 'Entrada necessária',
+      inputBody: 'O Orbi está aguardando sua resposta.',
+      turnDoneTitle: 'O Orbi terminou',
+      turnDoneBody: 'A resposta está pronta.',
+      turnErrorTitle: 'Falha no turno',
+      backgroundDoneTitle: 'Tarefa em segundo plano concluída',
+      backgroundFailedTitle: 'Tarefa em segundo plano falhou'
+    }
+  },
+
+  updates: {
+    stages: {
+      idle: 'Preparando…',
+      prepare: 'Preparando…',
+      fetch: 'Baixando…',
+      pull: 'Quase lá…',
+      pydeps: 'Finalizando…',
+      update: 'Atualizando o Orbi…',
+      rebuild: 'Reconstruindo o app desktop…',
+      restart: 'Reiniciando o Orbi…',
+      done: 'Atualização concluída',
+      manual: 'Atualize pelo terminal',
+      guiSkew: 'Atualize o app desktop',
+      error: 'Atualização pausada'
+    },
+    checking: 'Procurando atualizações…',
+    checkFailedTitle: 'Não foi possível verificar atualizações',
+    tryAgain: 'Tentar de novo',
+    notAvailableTitle: 'Atualização indisponível',
+    unsupportedMessage: 'Esta versão do Orbi não consegue se atualizar de dentro do app.',
+    connectionRetry: 'Verifique sua conexão e tente de novo.',
+    latestBody: 'Você está na versão mais recente.',
+    latestBodyBackend: 'O backend está na versão mais recente.',
+    allSetTitle: 'Tudo certo',
+    availableTitle: 'Nova atualização disponível',
+    availableBody: 'Uma nova versão do Orbi está pronta para instalar.',
+    availableTitleBackend: 'Atualização do backend disponível',
+    availableBodyBackend: 'Uma versão mais recente do backend conectado do Orbi está pronta para instalar.',
+    availableBodyNoChangelog: 'Uma versão mais recente está pronta. As notas de versão não estão disponíveis para este tipo de instalação.',
+    updateNow: 'Atualizar agora',
+    maybeLater: 'Talvez depois',
+    moreChanges: count => `+ mais ${count} mudança${count === 1 ? '' : 's'} inclusa${count === 1 ? '' : 's'}.`,
+    manualTitle: 'Atualize pelo terminal',
+    manualBody: 'Você instalou o Orbi pela linha de comando, então as atualizações rodam por lá também. Cole isto no seu terminal:',
+    manualPickedUp: 'O Orbi vai carregar a nova versão na próxima vez que você abri-lo.',
+    guiSkewTitle: 'Atualize o app desktop',
+    guiSkewBody:
+      'O backend foi atualizado, mas o pacote deste app desktop não mudou. Atualize ou reinstale o app desktop do Orbi (seu AppImage / .deb / .rpm) para alinhar.',
+    copy: 'Copiar',
+    copied: 'Copiado',
+    done: 'Concluído',
+    applyingBody:
+      'O atualizador do Orbi assume em uma janela própria e reabre o Orbi automaticamente ao terminar. Por favor, não reabra o Orbi manualmente enquanto ele atualiza.',
+    applyingBodyBackend:
+      'O backend remoto está aplicando a atualização e vai reiniciar. O Orbi reconecta automaticamente quando ele voltar.',
+    applyingClose: 'Esta janela será fechada enquanto a atualização roda, e o Orbi reabre sozinho.',
+    errorTitle: 'A atualização não terminou',
+    errorBody: 'Sem problemas — nada foi perdido. Você pode tentar de novo agora.',
+    notNow: 'Agora não',
+    applyStatus: {
+      preparing: 'Atualizando o backend…',
+      pulling: 'Backend atualizando…',
+      restarting: 'Backend reiniciando para carregar a atualização…',
+      notAvailable: 'Atualização indisponível para este backend.',
+      failed: 'Falha na atualização do backend.',
+      noReturn: 'O backend não voltou a ficar online. A atualização pode não ter sido concluída — verifique o host do backend.'
+    }
+  },
+
+  install: {
+    stageStates: {
+      pending: 'Pendente',
+      running: 'Instalando',
+      succeeded: 'Concluído',
+      skipped: 'Pulado',
+      failed: 'Falhou'
+    },
+    oneTimeTitle: 'O Orbi precisa de uma instalação única',
+    unsupportedDesc: platform =>
+      `A instalação automática no primeiro uso ainda não está disponível no ${platform}. Abra o Terminal e rode o comando abaixo, depois reabra este app. As próximas aberturas pulam esta etapa.`,
+    installCommand: 'Comando de instalação',
+    copyCommand: 'Copiar comando',
+    viewDocs: 'Ver documentação de instalação',
+    installTo: 'Será instalado em',
+    retryAfterRun: 'Já rodei -- tentar de novo',
+    failedTitle: 'Falha na instalação',
+    settingUpTitle: 'Configurando o Orbi',
+    finishingTitle: 'Finalizando',
+    failedDesc:
+      'Uma das etapas de instalação falhou. No Windows, isso pode acontecer se outra instância do Orbi (CLI ou desktop) estiver rodando. Feche qualquer instância do Orbi em execução e tente de novo. Veja os detalhes abaixo ou o log do desktop para a transcrição completa.',
+    activeDesc:
+      'Esta é uma configuração única. O instalador do Orbi está baixando dependências e configurando sua máquina. As próximas aberturas pulam esta etapa.',
+    progress: (completed, total) => `${completed} de ${total} etapas concluídas`,
+    currentStage: stage => ` -- agora: ${stage}`,
+    fetchingManifest: 'Buscando o manifesto do instalador...',
+    error: 'Erro',
+    hideOutput: 'Ocultar saída do instalador',
+    showOutput: 'Mostrar saída do instalador',
+    lines: count => `${count} linha${count === 1 ? '' : 's'}`,
+    noOutput: 'Nenhuma saída ainda.',
+    cancelling: 'Cancelando...',
+    cancelInstall: 'Cancelar instalação',
+    transcriptSaved: 'Transcrição completa salva em',
+    copiedOutput: 'Copiado!',
+    copyOutput: 'Copiar saída',
+    reloadRetry: 'Recarregar e tentar de novo'
+  },
+
+  onboarding: {
+    headerTitle: 'Vamos configurar o Orbi',
+    headerDesc: 'Conecte um provedor de modelo para começar a conversar. A maioria das opções leva um clique.',
+    preparingInstall: 'O Orbi está finalizando a instalação. Isso costuma levar menos de um minuto na primeira execução.',
+    starting: 'Iniciando o Orbi…',
+    lookingUpProviders: 'Buscando provedores...',
+    collapse: 'Recolher',
+    otherProviders: 'Outros provedores',
+    haveApiKey: 'Tenho uma chave de API',
+    chooseLater: 'Vou escolher um provedor depois',
+    recommended: 'Recomendado',
+    connected: 'Conectado',
+    featuredPitch: 'Uma assinatura, mais de 300 modelos de ponta — a forma recomendada de usar o Orbi',
+    fireworksPitch: 'API direta de modelos — modelos de ponta hospedados pela Fireworks',
+    openRouterPitch: 'Uma chave, centenas de modelos — um padrão sólido',
+    apiKeyOptions: {
+      fireworks: {
+        short: 'API direta de modelos',
+        description: 'Acesso direto a modelos hospedados pela Fireworks AI.'
+      },
+      openrouter: {
+        short: 'uma chave, muitos modelos',
+        description: 'Hospeda centenas de modelos atrás de uma única chave. Bom padrão para novas instalações.'
+      },
+      openai: { short: 'modelos classe GPT', description: 'Acesso direto aos modelos da OpenAI.' },
+      gemini: { short: 'modelos Gemini', description: 'Acesso direto aos modelos Google Gemini.' },
+      xai: { short: 'modelos Grok', description: 'Acesso direto aos modelos Grok da xAI.' },
+      local: {
+        short: 'auto-hospedado',
+        description: 'Aponte o Orbi para um endpoint local ou auto-hospedado compatível com OpenAI (vLLM, llama.cpp, Ollama, etc).'
+      }
+    },
+    backToSignIn: 'Voltar ao login',
+    getKey: 'Obter uma chave',
+    replaceCurrent: 'Substituir o valor atual',
+    pasteApiKey: 'Cole a chave de API',
+    localApiKeyPlaceholder: 'Chave de API (opcional — só se seu endpoint exigir)',
+    couldNotSave: 'Não foi possível salvar a credencial.',
+    connecting: 'Conectando',
+    update: 'Atualizar',
+    flowSubtitles: {
+      pkce: 'Abre seu navegador para login e continua aqui',
+      device_code: 'Abre uma página de verificação no seu navegador — o Orbi conecta automaticamente',
+      external: 'Faça login uma vez no seu terminal e volte para conversar'
+    },
+    startingSignIn: provider => `Iniciando o login com ${provider}...`,
+    verifyingCode: provider => `Verificando seu código com ${provider}...`,
+    connectedProvider: provider => `${provider} conectado`,
+    connectedPicking: provider => `${provider} conectado. Escolhendo um modelo padrão...`,
+    signInFailed: 'Falha no login. Tente de novo.',
+    pickDifferentProvider: 'Escolher outro provedor',
+    signInWith: provider => `Entrar com ${provider}`,
+    openedBrowser: provider => `Abrimos o ${provider} no seu navegador.`,
+    authorizeThere: 'Autorize o Orbi por lá.',
+    copyAuthCode: 'Copie o código de autorização e cole abaixo.',
+    pasteAuthCode: 'Cole o código de autorização',
+    reopenAuthPage: 'Reabrir a página de autorização',
+    autoBrowser: provider =>
+      `Abrimos o ${provider} no seu navegador. Autorize o Orbi por lá e você será conectado automaticamente — nada para copiar ou colar.`,
+    reopenSignInPage: 'Reabrir a página de login',
+    waitingAuthorize: 'Aguardando você autorizar...',
+    externalPending: provider =>
+      `O ${provider} faz login pela própria CLI. Rode este comando num terminal, depois volte e escolha "Já fiz login":`,
+    signedIn: 'Já fiz login',
+    deviceCodeOpened: provider => `Abrimos o ${provider} no seu navegador. Digite este código lá:`,
+    reopenVerification: 'Reabrir a página de verificação',
+    copy: 'Copiar',
+    defaultModel: 'Modelo padrão',
+    freeTier: 'Plano gratuito',
+    pro: 'Pro',
+    free: 'Grátis',
+    price: (input, output) => `${input} entrada / ${output} saída por Mtok`,
+    change: 'Alterar',
+    startChatting: 'Começar',
+    docs: provider => `Documentação do ${provider}`
   }
 })
