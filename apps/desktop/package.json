@@ -1,9 +1,9 @@
 {
   "name": "hermes",
-  "productName": "Hermes",
+  "productName": "Orbi",
   "private": true,
   "version": "0.17.0",
-  "description": "Native desktop shell for Hermes Agent.",
+  "description": "Aplicativo desktop do Orbi — seu agente de IA pessoal.",
   "author": "Nous Research",
   "type": "module",
   "main": "dist/electron-main.mjs",
@@ -156,9 +156,9 @@
   },
   "build": {
     "electronVersion": "40.10.2",
-    "appId": "com.nousresearch.hermes",
-    "productName": "Hermes",
-    "executableName": "Hermes",
+    "appId": "com.orbi.desktop",
+    "productName": "Orbi",
+    "executableName": "Orbi",
     "protocols": [
       {
         "name": "Hermes Protocol",
@@ -167,7 +167,7 @@
         ]
       }
     ],
-    "artifactName": "Hermes-${version}-${os}-${arch}.${ext}",
+    "artifactName": "Orbi-${version}-${os}-${arch}.${ext}",
     "icon": "assets/icon",
     "directories": {
       "output": "release"
@@ -203,11 +203,11 @@
       "entitlements": "electron/entitlements.mac.plist",
       "entitlementsInherit": "electron/entitlements.mac.inherit.plist",
       "extendInfo": {
-        "CFBundleDisplayName": "Hermes",
-        "CFBundleExecutable": "Hermes",
-        "CFBundleName": "Hermes",
-        "NSAudioCaptureUsageDescription": "Hermes uses audio capture for voice conversations.",
-        "NSMicrophoneUsageDescription": "Hermes uses the microphone for voice input and voice conversations."
+        "CFBundleDisplayName": "Orbi",
+        "CFBundleExecutable": "Orbi",
+        "CFBundleName": "Orbi",
+        "NSAudioCaptureUsageDescription": "O Orbi usa a captura de áudio para conversas por voz.",
+        "NSMicrophoneUsageDescription": "O Orbi usa o microfone para entrada e conversas por voz."
       },
       "gatekeeperAssess": false,
       "hardenedRuntime": true,
@@ -217,7 +217,7 @@
       ]
     },
     "dmg": {
-      "title": "Install Hermes",
+      "title": "Instalar Orbi",
       "backgroundColor": "#f5f5f7",
       "iconSize": 96,
       "window": {

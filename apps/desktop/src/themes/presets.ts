@@ -20,7 +20,7 @@ const SYSTEM_MONO =
 
 export const DEFAULT_TYPOGRAPHY: DesktopThemeTypography = { fontSans: SYSTEM_SANS, fontMono: SYSTEM_MONO }
 
-const NOUS_BLUE = '#0053FD'
+const NOUS_BLUE = '#6070FF'
 const PSYCHE_BLUE = '#1540B1'
 const PSYCHE_WARM = '#FFE6CB'
 
@@ -34,8 +34,8 @@ const nousTintTransparent = (pct: number) => `color-mix(in srgb, ${NOUS_BLUE} ${
  */
 export const nousTheme: DesktopTheme = {
   name: 'nous',
-  label: 'Nous',
-  description: 'Glass neutrals with Nous blue accents',
+  label: 'Orbi',
+  description: 'Preto cósmico com acento íris',
   colors: {
     background: '#F8FAFF',
     foreground: '#17171A',
@@ -64,31 +64,31 @@ export const nousTheme: DesktopTheme = {
     userBubbleBorder: nousTintTransparent(24)
   },
   darkColors: {
-    background: '#0D2F86',
-    foreground: PSYCHE_WARM,
-    card: '#12378F',
-    cardForeground: PSYCHE_WARM,
-    muted: '#183F9A',
-    mutedForeground: '#B5C7F3',
-    popover: '#123A96',
-    popoverForeground: PSYCHE_WARM,
-    primary: PSYCHE_WARM,
-    primaryForeground: '#0D2F86',
-    secondary: '#1B45A4',
-    secondaryForeground: '#E0E8FF',
-    accent: PSYCHE_BLUE,
-    accentForeground: '#F0F4FF',
-    border: '#3158AD',
-    input: '#0B2566',
-    ring: PSYCHE_WARM,
+    background: '#0B0B12',
+    foreground: '#F5F6FF',
+    card: '#14141F',
+    cardForeground: '#F5F6FF',
+    muted: '#1B1B2A',
+    mutedForeground: '#8A8FA6',
+    popover: '#12121C',
+    popoverForeground: '#F5F6FF',
+    primary: '#F5F6FF',
+    primaryForeground: '#0B0B12',
+    secondary: '#1E1E2E',
+    secondaryForeground: '#E6E7F2',
+    accent: '#1E1E33',
+    accentForeground: '#E6E7F2',
+    border: '#24243A',
+    input: '#1A1A2A',
+    ring: NOUS_BLUE,
     midground: NOUS_BLUE,
-    composerRing: PSYCHE_WARM,
+    composerRing: NOUS_BLUE,
     destructive: '#C0473A',
     destructiveForeground: '#FEF2F2',
-    sidebarBackground: '#09286F',
-    sidebarBorder: '#234A9C',
-    userBubble: '#143B91',
-    userBubbleBorder: '#3A63BD'
+    sidebarBackground: '#08080D',
+    sidebarBorder: '#1B1B2A',
+    userBubble: '#16162A',
+    userBubbleBorder: '#2A2A44'
   },
   typography: {
     fontSans: SYSTEM_SANS,
