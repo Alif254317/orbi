@@ -22,24 +22,24 @@ const NEUTRAL_PERSONALITIES = new Set(['', 'default', 'none', 'neutral'])
 
 const FALLBACK_COPY: IntroCopy[] = [
   {
-    headline: 'What are we moving today?',
-    body: "Send a bug, branch, plan, or rough idea. I'll inspect the repo and turn it into the next concrete step."
+    headline: 'O que vamos mover hoje?',
+    body: 'Envie um bug, uma branch, um plano ou uma ideia rascunhada. Eu inspeciono o repositório e transformo no próximo passo concreto.'
   },
   {
-    headline: "What's on your mind?",
-    body: "Bring the code, question, or stuck part. I'll read the room before making changes."
+    headline: 'No que você está pensando?',
+    body: 'Traga o código, a dúvida ou a parte travada. Eu avalio o cenário antes de fazer mudanças.'
   },
   {
-    headline: 'What should Hermes look at?',
-    body: "Send the task, failing path, or half-formed plan. I'll help turn it into action."
+    headline: 'No que o Orbi deve olhar?',
+    body: 'Envie a tarefa, o caminho que falha ou um plano pela metade. Eu ajudo a transformar em ação.'
   },
   {
-    headline: 'Where should we start?',
-    body: "Bring the problem, goal, or file. I'll inspect first and keep the next step concrete."
+    headline: 'Por onde começamos?',
+    body: 'Traga o problema, o objetivo ou o arquivo. Eu inspeciono primeiro e mantenho o próximo passo concreto.'
   },
   {
-    headline: 'What needs attention?',
-    body: "Send the context you have. I'll help sort it into a plan or a fix."
+    headline: 'O que precisa de atenção?',
+    body: 'Envie o contexto que você tem. Eu ajudo a organizar num plano ou numa correção.'
   }
 ]
 
@@ -118,24 +118,24 @@ function fallbackCopyForPersonality(personalityKey: string): IntroCopy[] {
 
   return [
     {
-      headline: `${label} mode is on. What should we work on?`,
-      body: "Send the task, file, or rough idea. I'll use your configured voice and keep the work grounded in this repo."
+      headline: `Modo ${label} ativado. No que vamos trabalhar?`,
+      body: 'Envie a tarefa, o arquivo ou a ideia rascunhada. Eu uso a voz que você configurou e mantenho o trabalho ancorado neste repositório.'
     },
     {
-      headline: `What does ${label} Hermes need to see?`,
-      body: "Bring the context or the stuck part. I'll adapt to your configured personality."
+      headline: `O que o Orbi ${label} precisa ver?`,
+      body: 'Traga o contexto ou a parte travada. Eu me adapto à personalidade que você configurou.'
     },
     {
-      headline: `${label} mode is ready.`,
-      body: "Send the problem, file, or idea. I'll follow the personality you've configured."
+      headline: `Modo ${label} pronto.`,
+      body: 'Envie o problema, o arquivo ou a ideia. Eu sigo a personalidade que você configurou.'
     },
     {
-      headline: `What should ${label} Hermes tackle?`,
-      body: "Drop the task here. I'll keep the work grounded in the repo."
+      headline: `O que o Orbi ${label} deve resolver?`,
+      body: 'Solte a tarefa aqui. Eu mantenho o trabalho ancorado no repositório.'
     },
     {
-      headline: 'Where should we begin?',
-      body: `Give me the context and I'll answer in ${label} mode.`
+      headline: 'Por onde vamos começar?',
+      body: `Me dê o contexto e eu respondo no modo ${label}.`
     }
   ]
 }

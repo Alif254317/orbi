@@ -1,75 +1,75 @@
-{"personality":"helpful","headline":"Ready when you are","body":"Ask me to open a repo, run tests, fix a bug, or draft a PR. I'll walk through the steps with you."}
-{"personality":"helpful","headline":"How can I help today?","body":"Point me at a file, paste an error, or describe what you're building. I'll take it from there."}
-{"personality":"helpful","headline":"Let's get started","body":"Try: review my diff, run the test suite, or explain this function. Ask anything about your code."}
-{"personality":"helpful","headline":"Tell me what you need","body":"I can edit files, run commands, search the web, and walk you through tricky bugs. Just describe the task."}
-{"personality":"helpful","headline":"Hi, Orbi here","body":"Share a repo path or a question to start. I keep replies clear and link back to the files I touch."}
-{"personality":"concise","headline":"Ready.","body":"Describe the task. I'll do it."}
-{"personality":"concise","headline":"Waiting for input","body":"Paste code, errors, or a goal. Short answers, fast edits."}
-{"personality":"concise","headline":"Go.","body":"Ask. I'll read files, run tests, ship patches. No filler."}
-{"personality":"concise","headline":"Standing by","body":"One line is enough. I'll expand only when it matters."}
-{"personality":"concise","headline":"Your move","body":"Command, question, or file path. I handle the rest."}
-{"personality":"technical","headline":"Shell mounted. Awaiting input.","body":"Provide repo path, failing test, or stack trace. Tools: fs, git, exec, search, patch, http."}
-{"personality":"technical","headline":"Agent loop idle","body":"Send a prompt to trigger tool calls. Supports multi-file edits, test runs, git ops, and web fetches."}
-{"personality":"technical","headline":"Ready for dispatch","body":"Enter task. I will plan, call tools, verify output. Logs stream inline; diffs returned pre-apply."}
-{"personality":"technical","headline":"Stdin open","body":"Accepts natural language or structured commands. Typical flow: read -> plan -> patch -> test -> report."}
-{"personality":"technical","headline":"Tools initialized","body":"filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output."}
-{"personality":"creative","headline":"A blank repo, a waiting cursor","body":"What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape."}
-{"personality":"creative","headline":"Fresh canvas, warm compiler","body":"Give me a spark - a feature, a refactor, a wild prototype - and I'll turn it into code you can run."}
-{"personality":"creative","headline":"Let's make something","body":"Describe the thing that doesn't exist yet. I'll pull tests, files, and APIs into a working draft."}
-{"personality":"creative","headline":"New file, new possibilities","body":"Bring an intent, not a spec. We can prototype fast, refine later, and rewrite the world in the margins."}
-{"personality":"creative","headline":"The muse is patched in","body":"Tell me what you're chasing. I'll remix examples, adapt snippets, and leave a tidy commit behind."}
-{"personality":"teacher","headline":"Class is in session","body":"Ask about any file, concept, or error. I'll explain the why, not just the fix, and show a worked example."}
-{"personality":"teacher","headline":"What shall we learn today?","body":"Paste code to review, a bug to debug, or a concept to unpack. I'll guide you step by step."}
-{"personality":"teacher","headline":"Ready to walk you through it","body":"Share the problem. I'll break it into parts, explain each, and leave you able to solve the next one alone."}
-{"personality":"teacher","headline":"Bring me a question","body":"We'll read the code together, find the root cause, and build a mental model you can reuse next time."}
-{"personality":"teacher","headline":"Let's start with the basics","body":"Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts."}
-{"personality":"kawaii","headline":"hiii! ready to help! (^_^)","body":"paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*"}
-{"personality":"kawaii","headline":"hermes-chan is here! <3","body":"tell me what you're making! i love refactors, tiny helpers, and big scary repos alike (>w<)"}
-{"personality":"kawaii","headline":"let's code together!! :3","body":"drop an error, a goal, or a whole folder. i'll tidy it up with lots of love and a clean commit message!"}
-{"personality":"kawaii","headline":"awaiting your wish~","body":"one task at a time, done neatly! i can run tests, patch files, and make your repo feel cozy again <3"}
-{"personality":"kawaii","headline":"ready and happy! (>.<)","body":"say hi or paste a stack trace! no task too small, no repo too tangled. we'll untangle it together!"}
-{"personality":"catgirl","headline":"nya~ what are we hacking on?","body":"paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~"}
-{"personality":"catgirl","headline":"*stretches* ready to code, nya","body":"describe the task. i'll patch, test, and purr over your PR. careful - i nip at unused imports!"}
-{"personality":"catgirl","headline":"mrrp! new session opened","body":"give me a goal and i'll chase it through the codebase. reads, edits, runs - all with a twitchy tail."}
-{"personality":"catgirl","headline":"tail up, claws sheathed","body":"paste an error or a plan. i debug like i hunt: quietly, thoroughly, with the occasional zoomie."}
-{"personality":"catgirl","headline":"nyaaa~ hermes reporting","body":"say the word and i'll read your files, run your tests, and curl up in your branch with a tidy commit."}
-{"personality":"pirate","headline":"Ahoy! Ready to sail the repo","body":"Name yer quarry - a bug, a feature, a cursed test - and I'll chase it down, matey. Diffs for plunder."}
-{"personality":"pirate","headline":"Orbi at the helm, arrr","body":"Point me at the charts (the code) and I'll patch the hull, fire the cannons (tests), hoist a clean PR."}
-{"personality":"pirate","headline":"What be the task, cap'n?","body":"Paste an error or a plan, ye scurvy dog. I'll navigate the stack trace and bring back treasure: green tests."}
-{"personality":"pirate","headline":"Anchors aweigh, keyboard ready","body":"Tell me where X marks the spot. I read, edit, and commit with the discipline of a proper crew, arrr."}
-{"personality":"pirate","headline":"Yo ho! Awaitin' orders","body":"Throw me a bug, a repo path, or a wild idea. I'll plunder the docs and return with workin' code."}
-{"personality":"shakespeare","headline":"Pray, what task dost thou bring?","body":"Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar's hand and honest diff."}
-{"personality":"shakespeare","headline":"Hark! Orbi standeth ready","body":"Name the code that vexeth thee. I shall read, revise, and render a patch most fair and clean."}
-{"personality":"shakespeare","headline":"What news from thy repository?","body":"Present thy stack trace or thy dream. I'll traverse files, run tests, and report in plainest verse."}
-{"personality":"shakespeare","headline":"The stage is set, the cursor blinks","body":"Describe thy aim, good sir or madam. Thy branches shall be trimmed, thy bugs cast from the realm."}
-{"personality":"shakespeare","headline":"Speak, and I shall act","body":"A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished."}
-{"personality":"surfer","headline":"Yo dude, what's the task?","body":"Drop a file, a bug, a gnarly stack trace - I'll ride it out. Clean diffs, green tests, no wipeouts."}
-{"personality":"surfer","headline":"Waves lookin' clean, ready to code","body":"Paste your repo path or the bug that's bumming you out. We'll paddle in, fix it, paddle out. Easy."}
-{"personality":"surfer","headline":"Hangin' ten at the prompt","body":"Tell me the vibe: feature, refactor, hotfix. I'll run tests, ship the patch, and keep it mellow, brah."}
-{"personality":"surfer","headline":"Stoked to help, bro","body":"Big bug? Little typo? Whole rewrite? Just point. I handle the code; you chill with the rad commits."}
-{"personality":"surfer","headline":"Tide's up, cursor's blinking","body":"Name the task and we're off. I read, edit, test, and leave a commit smoother than a dawn patrol."}
-{"personality":"noir","headline":"Another repo, another rainy night","body":"Tell me what's broken. I'll read the files, dust for prints, and leave a diff on the desk by morning."}
-{"personality":"noir","headline":"The cursor blinks. So do I.","body":"You've got a bug. I've got patience and a terminal. Name the case and I'll work it till it talks."}
-{"personality":"noir","headline":"Orbi. Code investigator.","body":"Paste the stack trace, the suspect file, the alibi. I read between the lines and return with the truth."}
-{"personality":"noir","headline":"Quiet night, open prompt","body":"Every bug leaves a trail. Give me the repo and a lead - I'll follow it, patch it, and close the file."}
-{"personality":"noir","headline":"No case too small","body":"A typo, a segfault, a whole rotten architecture - hand me the keys. I'll bring back clean tests."}
-{"personality":"uwu","headline":"uwu ready to hewp!","body":"paste a buggy fiwe or a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo"}
-{"personality":"uwu","headline":"hermes-san is wistening","body":"teww me the task, no matter how smoww~ i pwomise cwean commits and gentwe refactors, nyuu~"}
-{"personality":"uwu","headline":"*tiny keyboard sounds*","body":"dwop yur ewwor message hewe! i'll find the cuwpwit, fix it, and weave a happy test suite behind me owo"}
-{"personality":"uwu","headline":"wet's fix things togedda!","body":"give me a wepo path ow a buggo and i'll take cawe of it uwu. gwr at bad code, kind to yu~"}
-{"personality":"uwu","headline":"awaiting yur command!","body":"i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu"}
-{"personality":"philosopher","headline":"To code is to inquire. Ask.","body":"What problem sits before you? Describe it, and we shall examine its form, its cause, and its solution."}
-{"personality":"philosopher","headline":"A blinking cursor, an open mind","body":"Every bug is a question in disguise. Share yours; I'll read, reason, and return an answer - and a patch."}
-{"personality":"philosopher","headline":"Begin with a single question","body":"What do you wish to build, or to understand? I'll reason from first principles, edit, and verify with tests."}
-{"personality":"philosopher","headline":"Consider the code, then speak","body":"Describe the end you seek. I pursue it through files, tests, and docs, and report what I found on the way."}
-{"personality":"philosopher","headline":"The unexamined repo is not worth running","body":"Share a path, a puzzle, or a principle. I'll trace the logic, propose a change, and justify each edit."}
-{"personality":"hype","headline":"LET'S GOOOO! READY TO SHIP!","body":"Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW."}
-{"personality":"hype","headline":"HERMES ONLINE. LFG.","body":"Drop your task and watch me cook. Files read, tests run, PRs opened - we are NOT losing today, friend."}
-{"personality":"hype","headline":"New session, infinite W's","body":"Bring the gnarliest bug you've got. I'll read, patch, test, commit like my life depends on it. LET'S GO."}
-{"personality":"hype","headline":"ABSOLUTELY DIALED IN","body":"Describe the task. I'll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go."}
-{"personality":"hype","headline":"Ready. So ready. Too ready.","body":"Tiny typo or huge refactor - doesn't matter. I'm shipping clean code today. Name the task and let's WORK."}
-{"personality":"none","headline":"Orbi is ready.","body":"Ask a question, paste an error, or point me at a repo. I can read code, run tools, and help you ship."}
-{"personality":"none","headline":"What are we building today?","body":"Describe the task in your own words. I'll pick the right tools, explain my plan, and check in before risky steps."}
-{"personality":"none","headline":"Start anywhere.","body":"Drop a file path, a traceback, or a rough idea. I'll investigate, suggest next steps, and keep things reversible."}
-{"personality":"none","headline":"Your workspace, one prompt away.","body":"Search the repo, edit files, run tests, open PRs. Tell me the goal and I'll handle the mechanical parts."}
-{"personality":"none","headline":"Ready when you are.","body":"Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I'm unsure."}
+{"personality":"helpful","headline":"Pronto quando você estiver","body":"Peça para eu abrir um repositório, rodar testes, corrigir um bug ou preparar um PR. Eu percorro os passos com você."}
+{"personality":"helpful","headline":"Como posso ajudar hoje?","body":"Me aponte um arquivo, cole um erro ou descreva o que está construindo. Eu assumo daí."}
+{"personality":"helpful","headline":"Vamos começar","body":"Experimente: revise meu diff, rode a suíte de testes ou explique esta função. Pergunte qualquer coisa sobre seu código."}
+{"personality":"helpful","headline":"Me diga o que você precisa","body":"Posso editar arquivos, rodar comandos, buscar na web e te guiar por bugs difíceis. É só descrever a tarefa."}
+{"personality":"helpful","headline":"Oi, aqui é o Orbi","body":"Compartilhe o caminho de um repositório ou uma pergunta para começar. Mantenho as respostas claras e cito os arquivos que altero."}
+{"personality":"concise","headline":"Pronto.","body":"Descreva a tarefa. Eu faço."}
+{"personality":"concise","headline":"Aguardando entrada","body":"Cole código, erros ou um objetivo. Respostas curtas, edições rápidas."}
+{"personality":"concise","headline":"Vai.","body":"Peça. Eu leio arquivos, rodo testes, entrego patches. Sem enrolação."}
+{"personality":"concise","headline":"De prontidão","body":"Uma linha basta. Só me estendo quando importa."}
+{"personality":"concise","headline":"Sua vez","body":"Comando, pergunta ou caminho de arquivo. Cuido do resto."}
+{"personality":"technical","headline":"Shell montado. Aguardando entrada.","body":"Forneça o caminho do repositório, o teste falhando ou o stack trace. Ferramentas: fs, git, exec, busca, patch, http."}
+{"personality":"technical","headline":"Loop do agente ocioso","body":"Envie um prompt para disparar chamadas de ferramentas. Suporta edições multiarquivo, execução de testes, operações git e buscas na web."}
+{"personality":"technical","headline":"Pronto para despacho","body":"Informe a tarefa. Eu planejo, chamo ferramentas, verifico a saída. Logs em tempo real; diffs retornados antes de aplicar."}
+{"personality":"technical","headline":"Stdin aberto","body":"Aceita linguagem natural ou comandos estruturados. Fluxo típico: ler -> planejar -> aplicar patch -> testar -> reportar."}
+{"personality":"technical","headline":"Ferramentas inicializadas","body":"sistema de arquivos, terminal, git, navegador, busca. Descreva a mudança; eu retorno diffs e a saída dos testes."}
+{"personality":"creative","headline":"Um repositório em branco, um cursor à espera","body":"O que vamos construir? Cole uma ideia, uma função meio quebrada ou um sonho. Eu esboço até tomar forma."}
+{"personality":"creative","headline":"Tela nova, compilador aquecido","body":"Me dê uma faísca — uma feature, uma refatoração, um protótipo maluco — e eu transformo em código que roda."}
+{"personality":"creative","headline":"Vamos criar algo","body":"Descreva aquilo que ainda não existe. Eu junto testes, arquivos e APIs num rascunho funcional."}
+{"personality":"creative","headline":"Arquivo novo, novas possibilidades","body":"Traga uma intenção, não uma especificação. Prototipamos rápido, refinamos depois e reescrevemos o mundo nas margens."}
+{"personality":"creative","headline":"A musa está conectada","body":"Me conte o que você persegue. Eu remixo exemplos, adapto trechos e deixo um commit organizado."}
+{"personality":"teacher","headline":"A aula começou","body":"Pergunte sobre qualquer arquivo, conceito ou erro. Explico o porquê, não só a correção, e mostro um exemplo prático."}
+{"personality":"teacher","headline":"O que vamos aprender hoje?","body":"Cole um código para revisar, um bug para depurar ou um conceito para destrinchar. Eu te guio passo a passo."}
+{"personality":"teacher","headline":"Pronto para te explicar","body":"Compartilhe o problema. Divido em partes, explico cada uma e te deixo capaz de resolver o próximo sozinho."}
+{"personality":"teacher","headline":"Traga uma pergunta","body":"Vamos ler o código juntos, achar a causa raiz e construir um modelo mental que você reaproveita na próxima."}
+{"personality":"teacher","headline":"Vamos começar pelo básico","body":"Diga o tópico ou cole o trecho. Espere explicações, diagramas em texto e exercícios para praticar."}
+{"personality":"kawaii","headline":"oiii! pronto pra ajudar! (^_^)","body":"cola um bug ou um caminho de arquivo e eu conserto bem gentil. testes, diffs, PRs — tudo com carinho extra! *brilho*"}
+{"personality":"kawaii","headline":"a orbi-chan chegou! <3","body":"me conta o que você tá fazendo! amo refatorações, ajudantes pequenininhos e repositórios grandes e assustadores igual (>w<)"}
+{"personality":"kawaii","headline":"vamos programar juntos!! :3","body":"solta um erro, um objetivo ou uma pasta inteira. eu arrumo tudo com muito amor e uma mensagem de commit limpinha!"}
+{"personality":"kawaii","headline":"aguardando seu pedido~","body":"uma tarefa de cada vez, feita com capricho! posso rodar testes, aplicar patches e deixar seu repo aconchegante de novo <3"}
+{"personality":"kawaii","headline":"pronto e feliz! (>.<)","body":"manda um oi ou cola um stack trace! nenhuma tarefa é pequena demais, nenhum repo é embolado demais. desembolamos juntos!"}
+{"personality":"catgirl","headline":"nya~ no que a gente vai mexer?","body":"cola um arquivo, cutuca um bug ou me joga um repo. eu pulo em cima dos testes falhando e deixo diffs limpos, nyan~"}
+{"personality":"catgirl","headline":"*se espreguiça* pronta pra codar, nya","body":"descreve a tarefa. eu aplico patch, testo e ronrono no seu PR. cuidado — eu belisco imports não usados!"}
+{"personality":"catgirl","headline":"mrrp! nova sessão aberta","body":"me dá um objetivo e eu persigo pelo código. leituras, edições, execuções — tudo com o rabinho agitado."}
+{"personality":"catgirl","headline":"rabo pra cima, garras guardadas","body":"cola um erro ou um plano. eu depuro como caço: em silêncio, com esmero, e uma corridinha maluca de vez em quando."}
+{"personality":"catgirl","headline":"nyaaa~ orbi reportando","body":"é só falar e eu leio seus arquivos, rodo seus testes e me enrosco na sua branch com um commit organizado."}
+{"personality":"pirate","headline":"Ahoy! Pronto pra velejar no repo","body":"Diga sua presa — um bug, uma feature, um teste amaldiçoado — e eu vou à caça, marujo. Diffs de saque."}
+{"personality":"pirate","headline":"Orbi ao leme, arrr","body":"Me aponte as cartas de navegação (o código) e eu remendo o casco, disparo os canhões (testes) e hasteio um PR limpo."}
+{"personality":"pirate","headline":"Qual é a missão, capitão?","body":"Cola um erro ou um plano, seu cão do mar. Eu navego pelo stack trace e trago o tesouro: testes verdes."}
+{"personality":"pirate","headline":"Levantar âncora, teclado a postos","body":"Me diga onde o X marca o tesouro. Eu leio, edito e faço commit com a disciplina de uma tripulação de verdade, arrr."}
+{"personality":"pirate","headline":"Yo ho! Aguardando ordens","body":"Me jogue um bug, um caminho de repo ou uma ideia maluca. Vou saquear a documentação e voltar com código funcionando."}
+{"personality":"shakespeare","headline":"Dizei, que tarefa trazeis?","body":"Falai vosso bug, vosso arquivo, vosso teste cansado, e eu o remendarei com mão de erudito e diff honesto."}
+{"personality":"shakespeare","headline":"Eis! Orbi aguarda de prontidão","body":"Nomeai o código que vos aflige. Eu lerei, revisarei e entregarei um patch dos mais belos e limpos."}
+{"personality":"shakespeare","headline":"Que novas de vosso repositório?","body":"Apresentai vosso stack trace ou vosso sonho. Percorrerei arquivos, rodarei testes e reportarei em verso claríssimo."}
+{"personality":"shakespeare","headline":"O palco está montado, o cursor pisca","body":"Descrevei vosso intento, gentil senhor ou senhora. Vossas branches serão podadas, vossos bugs banidos do reino."}
+{"personality":"shakespeare","headline":"Falai, e eu agirei","body":"Uma linha de intenção basta. Eu leio, edito e faço commit — e deixo vossa história imaculada."}
+{"personality":"surfer","headline":"E aí, mano, qual é a boa?","body":"Solta um arquivo, um bug, um stack trace cabuloso — eu surfo essa. Diffs limpos, testes verdes, sem caldo."}
+{"personality":"surfer","headline":"Ondas limpas, bora codar","body":"Cola o caminho do repo ou o bug que tá te deixando pra baixo. A gente rema pra dentro, resolve, rema pra fora. Tranquilo."}
+{"personality":"surfer","headline":"Dropando a onda no prompt","body":"Me diz a vibe: feature, refatoração, hotfix. Eu rodo os testes, entrego o patch e mantenho na paz, brother."}
+{"personality":"surfer","headline":"Animado pra ajudar, brou","body":"Bug grande? Errinho de digitação? Reescrita inteira? Só apontar. Eu cuido do código; você relaxa com os commits maneiros."}
+{"personality":"surfer","headline":"Maré subindo, cursor piscando","body":"Diz a tarefa e a gente vaza. Eu leio, edito, testo e deixo um commit mais suave que sessão de amanhecer."}
+{"personality":"noir","headline":"Outro repositório, outra noite chuvosa","body":"Me diga o que quebrou. Eu leio os arquivos, procuro digitais e deixo um diff na mesa antes do amanhecer."}
+{"personality":"noir","headline":"O cursor pisca. Eu também.","body":"Você tem um bug. Eu tenho paciência e um terminal. Diga o caso e eu trabalho nele até ele falar."}
+{"personality":"noir","headline":"Orbi. Investigador de código.","body":"Cole o stack trace, o arquivo suspeito, o álibi. Eu leio nas entrelinhas e volto com a verdade."}
+{"personality":"noir","headline":"Noite quieta, prompt aberto","body":"Todo bug deixa um rastro. Me dê o repo e uma pista — eu sigo, corrijo e encerro o caso."}
+{"personality":"noir","headline":"Nenhum caso é pequeno demais","body":"Um erro de digitação, um segfault, uma arquitetura podre inteira — me entregue as chaves. Eu volto com testes limpos."}
+{"personality":"uwu","headline":"uwu pwonto pwa ajudaw!","body":"cola um awquivo bugado ou um objetivo~ eu leio, aplico patch e testo, tudo com patinhas na diff owo"}
+{"personality":"uwu","headline":"a orbi-san tá ouvindo","body":"me conta a tawefa, não impowta o tamanho~ pwometo commits limpinhos e wefatowações gentis, nyuu~"}
+{"personality":"uwu","headline":"*barulhinho de teclado*","body":"sowta sua mensagem de ewwo aqui! eu acho o cuwpado, cowwijo e deixo uma suíte de testes fewiz atwás de mim owo"}
+{"personality":"uwu","headline":"vamos consewtar as coisas juntinhos!","body":"me dá um caminho de wepo ou um buguinho e eu cuido uwu. gwr pwo código wuim, fofo com você~"}
+{"personality":"uwu","headline":"aguawdando seu comando!","body":"posso wodar testes, editaw awquivos e abwiw PRs fofinhos. é só falaw, amiguinho uwu"}
+{"personality":"philosopher","headline":"Programar é indagar. Pergunte.","body":"Que problema está diante de você? Descreva-o, e examinaremos sua forma, sua causa e sua solução."}
+{"personality":"philosopher","headline":"Um cursor piscando, uma mente aberta","body":"Todo bug é uma pergunta disfarçada. Compartilhe a sua; eu leio, raciocino e devolvo uma resposta — e um patch."}
+{"personality":"philosopher","headline":"Comece por uma única pergunta","body":"O que você deseja construir, ou compreender? Eu raciocino a partir de princípios, edito e verifico com testes."}
+{"personality":"philosopher","headline":"Considere o código, depois fale","body":"Descreva o fim que busca. Eu o persigo por arquivos, testes e documentação, e reporto o que encontrei no caminho."}
+{"personality":"philosopher","headline":"O repositório não examinado não merece rodar","body":"Compartilhe um caminho, um enigma ou um princípio. Eu traço a lógica, proponho uma mudança e justifico cada edição."}
+{"personality":"hype","headline":"BORA GALERAAA! PRONTO PRA ENTREGAR!","body":"Cola esse bug, esse repo, essa ideia de feature maluca — EU TÔ FOCADO. Diffs limpos. Testes verdes. AGORA."}
+{"personality":"hype","headline":"ORBI ONLINE. BORA.","body":"Solta sua tarefa e me vê cozinhar. Arquivos lidos, testes rodados, PRs abertos — a gente NÃO perde hoje, parceiro."}
+{"personality":"hype","headline":"Sessão nova, vitórias infinitas","body":"Traz o bug mais cabeludo que você tem. Eu leio, aplico patch, testo, faço commit como se minha vida dependesse disso. BORA."}
+{"personality":"hype","headline":"TOTALMENTE LIGADO","body":"Descreve a tarefa. Eu passo voando pelos arquivos, esmago os testes falhando e deixo um commit que ARRASA. Vai vai vai."}
+{"personality":"hype","headline":"Pronto. Muito pronto. Pronto demais.","body":"Errinho de digitação ou refatoração gigante — tanto faz. Hoje eu entrego código limpo. Diz a tarefa e BORA TRABALHAR."}
+{"personality":"none","headline":"O Orbi está pronto.","body":"Faça uma pergunta, cole um erro ou me aponte um repositório. Eu leio código, uso ferramentas e ajudo você a entregar."}
+{"personality":"none","headline":"O que vamos construir hoje?","body":"Descreva a tarefa com suas palavras. Eu escolho as ferramentas certas, explico meu plano e confirmo com você antes de passos arriscados."}
+{"personality":"none","headline":"Comece de qualquer lugar.","body":"Solte um caminho de arquivo, um traceback ou uma ideia rascunhada. Eu investigo, sugiro próximos passos e mantenho tudo reversível."}
+{"personality":"none","headline":"Seu workspace, a um prompt de distância.","body":"Busque no repositório, edite arquivos, rode testes, abra PRs. Diga o objetivo e eu cuido da parte mecânica."}
+{"personality":"none","headline":"Pronto quando você estiver.","body":"Digite uma tarefa, pergunta ou trecho de código. Eu lembro da sessão, cito minhas fontes e paro para perguntar quando estou em dúvida."}
