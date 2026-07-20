@@ -2284,13 +2284,12 @@ async function checkUpdates() {
     ? await git(['rev-list', `HEAD..origin/${branch}`, '--count'])
     : ''
 
-  const behind = resolveBehindCount({
-    countStr,
-    currentSha,
-    targetSha,
-    isShallow,
-    hasMergeBase
-  })
+  // Orbi: auto-update CONGELADO. Sempre reportamos "atualizado" (0 commits atrás)
+  // para o updater nunca puxar o upstream da Nous por cima do rebrand Orbi.
+  // Para reativar no futuro, troque `0` por resolveBehindCount({ ... }) abaixo.
+  void resolveBehindCount
+  void countStr
+  const behind = 0
 
   const commits = behind > 0 ? await readCommitLog(updateRoot, branch) : []
 
